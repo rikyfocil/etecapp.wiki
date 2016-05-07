@@ -7,7 +7,7 @@
 
 **UC-002**: 
 - The app must be integrated with the web service and this integration should be tested ![status](https://img.shields.io/badge/Status-TODO-red.svg)
-- The admin web should correct issues #6 and #7 ![status](https://img.shields.io/badge/Status-TODO-red.svg)
+- The admin web should correct issues #6 and #7 ![status](https://img.shields.io/badge/Status-Issues%20pending-blue.svg)
 
 **UC-004**
 - Suscribe to a route via admin web ![status](https://img.shields.io/badge/Status-Done-brightgreen.svg)
@@ -15,5 +15,5 @@
 
 **UC-006**
 - Admin web ![status](https://img.shields.io/badge/Status-Done-brightgreen.svg)
-- Correct issues ![status](https://img.shields.io/badge/Status-TODO-red.svg)
+- Correct issues ![status](https://img.shields.io/badge/Status-Issues%20pending-blue.svg)
  
