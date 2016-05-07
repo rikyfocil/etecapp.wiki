@@ -13,7 +13,6 @@
 - Suscribe to a route via admin web ![status](https://img.shields.io/badge/Status-Done-brightgreen.svg)
 - App connection to the web service ![status](https://img.shields.io/badge/Status-TODO-red.svg)
 
-**UC-006**
-- Admin web ![status](https://img.shields.io/badge/Status-Done-brightgreen.svg)
-- Correct issues ![status](https://img.shields.io/badge/Status-Issues%20pending-blue.svg)
+**UC-005**
+- Admin web ![status](https://img.shields.io/badge/Status-Issues%20pending-blue.svg)
  
