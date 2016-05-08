@@ -14,7 +14,8 @@
 
 **UC-004**
 - Suscribe to a route via admin web ![status](https://img.shields.io/badge/Status-Done-brightgreen.svg)
-- App connection to the web service ![status](https://img.shields.io/badge/Status-TODO-red.svg)
+- App connection to the web service ![status](https://img.shields.io/badge/Status-Testing%20required-yellow.svg)
+- Manual test of the correct integration ![status](https://img.shields.io/badge/Status-Manual%20testing%20required-yellow.svg)
 
 **UC-005**
 - Admin web ![status](https://img.shields.io/badge/Status-Issues%20pending-blue.svg)
