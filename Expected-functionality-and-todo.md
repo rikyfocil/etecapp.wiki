@@ -20,3 +20,8 @@
 **UC-005**
 - Admin web ![status](https://img.shields.io/badge/Status-Issues%20pending-blue.svg)
  
+**UC-006**
+- Driver tracking system - The app must provide a way to login drivers  ![status](https://img.shields.io/badge/Status-TODO-red.svg)
+- Driver login system - The admin web must provide a way to login drivers  ![status](https://img.shields.io/badge/Status-TODO-red.svg)
+
+
