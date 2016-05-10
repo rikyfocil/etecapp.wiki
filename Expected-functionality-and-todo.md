@@ -21,6 +21,6 @@
 - Admin web ![status](https://img.shields.io/badge/Status-Issues%20pending-blue.svg)
  
 **UC-006**
-- Driver tracking system - The app must provide a way to login drivers  ![status](https://img.shields.io/badge/Status-TODO-red.svg)
-- Driver login system - The admin web must provide a way to login drivers  ![status](https://img.shields.io/badge/Status-TODO-red.svg)
+- Driver tracking system - The app must provide a way to login drivers  ![status](https://img.shields.io/badge/Status-Testing%20required-yellow.svg)
+- Driver login system - The admin web must provide a way to login drivers  ![status](https://img.shields.io/badge/Status-Testing%20required-yellow.svg)
 - Driver VC - There should have a simple view controller to work without wasting too much data ![status](https://img.shields.io/badge/Status-Manual%20testing%20required-yellow.svg)
