@@ -17,8 +17,8 @@
 - App connection to the web service ![status](https://img.shields.io/badge/Status-Testing%20required-yellow.svg)
 - Manual test of the correct integration ![status](https://img.shields.io/badge/Status-Done-brightgreen.svg)
 
-**UC-005**
-- Admin web ![status](https://img.shields.io/badge/Status-Done-brightgreen.svg)
+**UC-005** ![status](https://img.shields.io/badge/Status-Done-brightgreen.svg)
+- Admin web 
  
 **UC-006**
 - Driver tracking system - The app must provide a way to login drivers  ![status](https://img.shields.io/badge/Status-Testing%20required-yellow.svg)
