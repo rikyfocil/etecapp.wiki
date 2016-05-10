@@ -1,5 +1,5 @@
 **UC-001**:
-- If you press a button the expresso schedule will be shown ![status](https://img.shields.io/badge/Status-TODO-red.svg) 
+- If you press a button the expresso schedule will be shown ![status](https://img.shields.io/badge/Status-Testing%20required-yellow.svg)
 
 **UC-003**: 
 - The application shows a map with the position of every bus that the user is subscribed to ![status](https://img.shields.io/badge/Status-Testing%20required-yellow.svg)
