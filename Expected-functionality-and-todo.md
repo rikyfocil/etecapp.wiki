@@ -6,10 +6,10 @@
 - We need to make corrections to the Use case definition. ![status](https://img.shields.io/badge/Status-TODO-red.svg)
 
 **UC-002**: 
-- Login - The app must be integrated with the web service and this integration should be tested  ![status](https://img.shields.io/badge/Status-Testing%20required-yellow.svg)
+- Login - The app must be integrated with the web service and this integration should be tested  ![status](https://img.shields.io/badge/Status-Done-brightgreen.svg)
 - The app must pass the user to the other view controllers ![status](https://img.shields.io/badge/Status-Testing%20required-yellow.svg)
-- The app must determine if the logged user is a driver or a normal user via the naming convention "D" for driver ![status](https://img.shields.io/badge/Status-Testing%20required-yellow.svg)
-- Update login test cases to reflect new changes ![status](https://img.shields.io/badge/Status-Testing%20required-yellow.svg)
+- The app must determine if the logged user is a driver or a normal user via the naming convention "D" for driver ![status](https://img.shields.io/badge/Status-Done-brightgreen.svg)
+- Update login test cases to reflect new changes ![status](https://img.shields.io/badge/Status-Done-brightgreen.svg)
 - The API returns a forbidden message right now ![status](https://img.shields.io/badge/Status-Done-brightgreen.svg)
 
 **UC-004**
